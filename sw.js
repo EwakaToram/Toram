@@ -74,7 +74,6 @@ self.addEventListener('fetch', event => {
 
   // Jangan cache API, autentikasi, dan admin.
   if (isExcluded(url)) {
-    event.respondWith(fetch(request));
     return;
   }
 
@@ -145,7 +144,4 @@ self.addEventListener('fetch', event => {
 
     return;
   }
-
-  // Request lainnya langsung ke jaringan.
-  event.respondWith(fetch(request));
 });
