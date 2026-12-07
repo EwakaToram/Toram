@@ -1,12 +1,9 @@
-
-const CACHE_NAME = 'toram-tools-v2';
+const CACHE_NAME = 'toram-tools-v3';
 
 const STATIC_URLS = [
   '/',
   '/index.html',
-  '/manifest.json',
-  'https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&display=swap',
-  'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css'
+  '/manifest.json'
 ];
 
 const EXCLUDED_PATHS = [
@@ -72,16 +69,19 @@ self.addEventListener('fetch', event => {
 
   const url = new URL(request.url);
 
-  // Jangan cache API, autentikasi, dan admin.
-  if (isExcluded(url)) {
+  // Jangan intersep request dari domain eksternal.
+  if (url.origin !== self.location.origin) return;
+
+  // Jangan cache API, autentikasi, admin, dan SW.
+  if (
+    isExcluded(url) ||
+    url.pathname === '/sw.js'
+  ) {
     return;
   }
 
   // JSON publik: network-first, cache sebagai fallback.
-  if (
-    url.origin === self.location.origin &&
-    url.pathname.endsWith('.json')
-  ) {
+  if (url.pathname.endsWith('.json')) {
     event.respondWith((async () => {
       const cache = await caches.open(CACHE_NAME);
 
@@ -103,9 +103,9 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // Aset statis: cache-first.
+  // Aset lokal: cache-first.
   const isStatic =
-    STATIC_URLS.includes(url.href) ||
+    STATIC_URLS.includes(url.pathname) ||
     ['style', 'script', 'font', 'image'].includes(
       request.destination
     );
@@ -127,7 +127,7 @@ self.addEventListener('fetch', event => {
     return;
   }
 
-  // Halaman: jaringan terlebih dahulu.
+  // Navigasi: network-first, fallback offline.
   if (request.mode === 'navigate') {
     event.respondWith((async () => {
       try {
@@ -144,4 +144,6 @@ self.addEventListener('fetch', event => {
 
     return;
   }
+
+  // Request lainnya ditangani langsung oleh browser.
 });
