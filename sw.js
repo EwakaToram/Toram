@@ -1,79 +1,171 @@
-const CACHE_NAME = 'toram-tools-v1';
+
+const CACHE_NAME = 'toram-tools-v2';
+
 const STATIC_URLS = [
   '/',
   '/index.html',
-  '/manifest.json',
-  'https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&display=swap',
-  'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css'
-
+  '/manifest.json'
 ];
+
+const EXCLUDED_PATHS = [
+  '/api/',
+  '/functions/',
+  '/rest/',
+  '/auth/',
+  '/admin/'
+];
+
+// Jangan cache request yang bukan GET.
+function isGetRequest(request) {
+  return request.method === 'GET';
+}
+
+// Hindari menyimpan data API, autentikasi, dan panel admin.
+function isExcluded(url) {
+  return EXCLUDED_PATHS.some(path =>
+    url.pathname.toLowerCase().includes(path)
+  );
+}
+
+function isCacheableResponse(response) {
+  return response &&
+    (response.status === 200 || response.type === 'opaque');
+}
+
+// Simpan salinan response tanpa mengganggu response utama.
+async function saveToCache(cache, request, response) {
+  if (!isCacheableResponse(response)) return;
+
+  try {
+    await cache.put(request, response.clone());
+  } catch (error) {
+    console.warn('[SW] Gagal menyimpan cache:', error);
+  }
+}
 
 self.addEventListener('install', event => {
   event.waitUntil(
-    caches.open(CACHE_NAME)
-      .then(cache => cache.addAll(STATIC_URLS))
-      .then(() => self.skipWaiting())
+    (async () => {
+      const cache = await caches.open(CACHE_NAME);
+
+      // Satu aset gagal tidak menggagalkan seluruh proses install.
+      await Promise.allSettled(
+        STATIC_URLS.map(url => cache.add(url))
+      );
+
+      await self.skipWaiting();
+    })()
   );
 });
-
 
 self.addEventListener('activate', event => {
   event.waitUntil(
-    caches.keys().then(cacheNames => {
-      return Promise.all(
-        cacheNames.map(name => {
-          if (name !== CACHE_NAME) {
-            return caches.delete(name);
-          }
-        })
+    (async () => {
+      const cacheNames = await caches.keys();
+
+      // Hapus hanya cache versi lama milik aplikasi ini.
+      await Promise.all(
+        cacheNames
+          .filter(name =>
+            name.startsWith('toram-tools-') &&
+            name !== CACHE_NAME
+          )
+          .map(name => caches.delete(name))
       );
-    })
+
+      await self.clients.claim();
+    })()
   );
-  return self.clients.claim();
 });
 
 self.addEventListener('fetch', event => {
-  const url = new URL(event.request.url);
+  const request = event.request;
+  const url = new URL(request.url);
 
+  // Lewati POST, PUT, PATCH, DELETE, dan metode lainnya.
+  if (!isGetRequest(request)) return;
 
-  if (url.pathname.endsWith('.json')) {
-    event.respondWith(
-      caches.open(CACHE_NAME).then(cache => {
-        return cache.match(event.request).then(cachedResponse => {
-          const fetchPromise = fetch(event.request)
-            .then(networkResponse => {
-              cache.put(event.request, networkResponse.clone());
-              return networkResponse;
-            })
-            .catch(() => cachedResponse); // offline fallback
-          return cachedResponse || fetchPromise;
-        });
-      })
-    );
+  // Jangan cache request autentikasi, API, dan admin.
+  if (isExcluded(url)) {
+    event.respondWith(fetch(request));
     return;
   }
 
-  
+  // JSON publik: network-first, cache sebagai fallback offline.
   if (
-    STATIC_URLS.includes(event.request.url) ||
-    event.request.destination === 'style' ||
-    event.request.destination === 'script' ||
-    event.request.destination === 'font' ||
-    event.request.destination === 'image'
+    url.origin === self.location.origin &&
+    url.pathname.endsWith('.json')
   ) {
     event.respondWith(
-      caches.match(event.request).then(cached => {
-        return cached || fetch(event.request).then(response => {
-          caches.open(CACHE_NAME).then(cache => cache.put(event.request, response.clone()));
+      (async () => {
+        const cache = await caches.open(CACHE_NAME);
+
+        try {
+          const response = await fetch(request);
+
+          await saveToCache(cache, request, response);
+
           return response;
-        });
-      })
+        } catch (error) {
+          const cached = await cache.match(request);
+
+          if (cached) return cached;
+
+          throw error;
+        }
+      })()
     );
+
     return;
   }
 
-  
-  event.respondWith(
-    fetch(event.request).catch(() => caches.match(event.request))
-  );
+  // Aset statis: cache-first.
+  const isStaticAsset =
+    STATIC_URLS.includes(url.pathname) ||
+    ['style', 'script', 'font', 'image'].includes(
+      request.destination
+    );
+
+  if (isStaticAsset) {
+    event.respondWith(
+      (async () => {
+        const cache = await caches.open(CACHE_NAME);
+        const cached = await cache.match(request);
+
+        if (cached) {
+          return cached;
+        }
+
+        const response = await fetch(request);
+
+        await saveToCache(cache, request, response);
+
+        return response;
+      })()
+    );
+
+    return;
+  }
+
+  // Halaman navigasi: gunakan jaringan, fallback ke index.html.
+  if (request.mode === 'navigate') {
+    event.respondWith(
+      (async () => {
+        try {
+          return await fetch(request);
+        } catch (error) {
+          const cached = await caches.match('/index.html');
+
+          if (cached) return cached;
+
+          throw error;
+        }
+      })()
+    );
+
+    return;
+  }
+
+  // Request lainnya langsung ke jaringan.
+  event.respondWith(fetch(request));
 });
