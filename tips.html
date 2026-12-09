@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#edf2f7">
+<meta name="description" content="Panduan mengenali modus penipuan digital, melindungi data dan uang, serta langkah melapor jika menjadi korban.">
+<title>Tips Anti Penipuan | LuckNub</title>
+<style>
+:root{--bg-body:#edf2f7;--bg-card:rgba(255,255,255,.78);--bg-panel:rgba(255,255,255,.62);--bg-input:rgba(226,232,240,.8);--text-primary:#1e293b;--text-secondary:#475569;--text-muted:#94a3b8;--border-light:rgba(255,255,255,.65);--line:rgba(203,213,225,.65);--shadow-card:0 10px 35px rgba(148,163,184,.18);--blue:#3b82f6;--blue-dark:#2563eb;--green:#16a34a;--red:#dc2626;--amber:#d97706;--soft-blue:rgba(59,130,246,.09);--soft-red:rgba(239,68,68,.09);--soft-green:rgba(34,197,94,.10);--soft-amber:rgba(245,158,11,.12)}
+body.dark-mode{--bg-body:#0f172a;--bg-card:rgba(15,23,42,.88);--bg-panel:rgba(30,41,59,.72);--bg-input:rgba(51,65,85,.7);--text-primary:#e2e8f0;--text-secondary:#cbd5e1;--text-muted:#94a3b8;--border-light:rgba(255,255,255,.08);--line:rgba(100,116,139,.35);--shadow-card:0 10px 35px rgba(0,0,0,.5);--soft-blue:rgba(59,130,246,.15);--soft-red:rgba(239,68,68,.14);--soft-green:rgba(34,197,94,.13);--soft-amber:rgba(245,158,11,.14)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{min-height:100vh;display:flex;justify-content:center;align-items:flex-start;padding:10px;background:linear-gradient(135deg,#edf2f7,#dfe9f3,#f8fafc);color:var(--text-primary);font-family:Arial,sans-serif;transition:background .25s,color .25s}body.dark-mode{background:var(--bg-body)}
+.card{width:100%;max-width:480px;max-height:none;min-height:calc(100vh - 20px);padding:20px;border-radius:28px;background:var(--bg-card);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid var(--border-light);box-shadow:var(--shadow-card);position:relative;overflow:hidden}
+.top-controls{display:flex;align-items:center;justify-content:space-between;margin:-2px 0 12px}.back-link,.theme-btn{height:38px;min-width:38px;padding:0 12px;border:1px solid var(--line);border-radius:40px;background:var(--bg-panel);color:var(--text-primary);display:inline-flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;font-size:13px;font-weight:700;cursor:pointer;box-shadow:0 3px 10px rgba(0,0,0,.04)}.theme-btn{width:38px;padding:0;font-size:17px}.back-link:active,.theme-btn:active{transform:scale(.97)}
+h1{font-family:Georgia,'Times New Roman',serif;text-align:center;font-size:29px;line-height:1.15;letter-spacing:2.5px;margin:4px 0 7px;padding:0 6px 12px;position:relative;color:var(--text-primary);text-shadow:0 0 6px rgba(255,255,255,.7),0 0 15px rgba(96,165,250,.4)}h1:after{content:"";position:absolute;left:15%;bottom:0;width:70%;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,#3b82f6,transparent)}.subtitle{text-align:center;color:var(--text-muted);font-size:12px;line-height:1.5;margin:8px auto 15px;max-width:340px}.updated{text-align:center;color:var(--text-muted);font-size:10px;margin-top:5px}
+.hero{padding:14px;border-radius:18px;background:linear-gradient(135deg,rgba(59,130,246,.13),rgba(96,165,250,.06));border:1px solid rgba(59,130,246,.22);margin:14px 0 12px}.hero-top{display:flex;gap:10px;align-items:center}.hero-icon{width:42px;height:42px;flex:0 0 42px;display:flex;align-items:center;justify-content:center;border-radius:13px;background:linear-gradient(135deg,#60a5fa,#2563eb);font-size:22px;box-shadow:0 5px 14px rgba(37,99,235,.2)}.hero h2{font-size:16px;letter-spacing:.1px;margin:0 0 4px;text-align:left;color:var(--text-primary);font-family:Arial,sans-serif}.hero p{font-size:12px;line-height:1.55;color:var(--text-secondary)}.hero-note{margin-top:10px;padding-top:9px;border-top:1px solid rgba(59,130,246,.17);font-size:11px;line-height:1.5;color:var(--text-secondary)}
+.section{margin:20px 0}.section-head{display:flex;align-items:center;gap:8px;margin-bottom:10px}.section-icon{width:29px;height:29px;flex:0 0 29px;border-radius:9px;background:var(--soft-blue);display:flex;align-items:center;justify-content:center;font-size:15px}.section h2{font-family:Georgia,'Times New Roman',serif;font-size:18px;letter-spacing:.2px;color:var(--text-primary);margin:0;text-align:left}.section-intro{font-size:12px;line-height:1.6;color:var(--text-muted);margin:-3px 0 10px}
+.stop-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.stop-card{padding:11px;border-radius:14px;background:var(--bg-panel);border:1px solid var(--line);min-height:116px}.stop-letter{font-family:Georgia,serif;font-weight:800;font-size:24px;color:#3b82f6;line-height:1;margin-bottom:6px}.stop-card h3{font-size:12px;margin-bottom:5px;color:var(--text-primary)}.stop-card p{font-size:11px;line-height:1.5;color:var(--text-secondary)}
+.quick-alert{padding:11px 12px;border-radius:13px;background:var(--soft-amber);border:1px solid rgba(217,119,6,.25);font-size:11px;line-height:1.6;color:var(--text-secondary);margin-top:10px}.quick-alert strong{color:var(--amber)}
+.modus-list{display:flex;flex-direction:column;gap:8px}.modus{border:1px solid var(--line);border-radius:15px;background:var(--bg-panel);overflow:hidden}.modus summary{list-style:none;cursor:pointer;padding:12px;display:flex;align-items:center;gap:9px;font-size:13px;font-weight:800;color:var(--text-primary)}.modus summary::-webkit-details-marker{display:none}.modus summary:after{content:"＋";margin-left:auto;color:var(--text-muted);font-size:17px;font-weight:500}.modus[open] summary:after{content:"−"}.modus-num{width:27px;height:27px;flex:0 0 27px;border-radius:9px;background:var(--soft-blue);color:#2563eb;display:flex;align-items:center;justify-content:center;font-size:12px}.modus-body{padding:0 12px 13px 48px}.modus-body p{font-size:11.5px;line-height:1.62;color:var(--text-secondary);margin:0 0 8px}.modus-body ul{padding-left:16px;margin:0 0 8px}.modus-body li{font-size:11.5px;line-height:1.58;color:var(--text-secondary);margin:3px 0}.modus-body .label{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.7px;color:var(--text-muted);font-weight:800;margin:9px 0 3px}.redflag{padding:8px 10px;border-radius:10px;background:var(--soft-red);border-left:3px solid #ef4444;color:var(--text-secondary);font-size:11px;line-height:1.55;margin-top:7px}.safe-tip{padding:8px 10px;border-radius:10px;background:var(--soft-green);border-left:3px solid #22c55e;color:var(--text-secondary);font-size:11px;line-height:1.55;margin-top:7px}
+.case-card{padding:12px;border-radius:15px;background:var(--bg-panel);border:1px solid var(--line);margin-bottom:9px}.case-date{font-size:10px;font-weight:800;letter-spacing:.6px;color:#2563eb;margin-bottom:5px;text-transform:uppercase}.case-card h3{font-size:13px;line-height:1.4;margin-bottom:6px;color:var(--text-primary)}.case-card p{font-size:11.5px;color:var(--text-secondary);line-height:1.6}.case-source{display:inline-flex;align-items:center;gap:5px;margin-top:8px;text-decoration:none;color:#2563eb;font-size:10.5px;font-weight:800}.case-source:hover{text-decoration:underline}.case-footnote{font-size:10px;line-height:1.5;color:var(--text-muted);margin-top:7px}
+.checklist{display:grid;gap:7px}.check-row{display:flex;gap:9px;align-items:flex-start;padding:10px;border-radius:12px;background:var(--bg-panel);border:1px solid var(--line)}.check-row .check{color:#16a34a;font-size:15px;font-weight:900}.check-row p{font-size:11.5px;line-height:1.55;color:var(--text-secondary)}.check-row strong{color:var(--text-primary)}
+.emergency{padding:13px;border-radius:16px;background:var(--soft-red);border:1px solid rgba(239,68,68,.22)}.emergency h3{font-size:14px;margin-bottom:8px;color:var(--red)}.emergency ol{padding-left:18px}.emergency li{font-size:11.5px;line-height:1.6;color:var(--text-secondary);margin:5px 0}.emergency strong{color:var(--text-primary)}
+.report-links{display:grid;grid-template-columns:1fr 1fr;gap:8px}.report-link{display:flex;flex-direction:column;gap:4px;padding:11px;border-radius:13px;text-decoration:none;background:var(--bg-panel);border:1px solid var(--line);color:var(--text-primary);min-width:0}.report-link strong{font-size:12px}.report-link span{font-size:10px;color:var(--text-muted);line-height:1.4}.report-link em{font-style:normal;font-size:10px;color:#2563eb;font-weight:800;overflow-wrap:anywhere}
+.source-list{display:grid;gap:7px}.source-list a{display:block;padding:9px 10px;border-radius:11px;background:var(--bg-panel);border:1px solid var(--line);font-size:10.5px;line-height:1.5;color:var(--text-secondary);text-decoration:none}.source-list a strong{color:var(--text-primary)}.source-list a:hover{border-color:#60a5fa;color:var(--blue-dark)}.disclaimer{font-size:10px;line-height:1.6;color:var(--text-muted);padding:11px;border-top:1px solid var(--line);margin-top:17px}.footer{text-align:center;font-family:Georgia,'Times New Roman',serif;font-size:12px;letter-spacing:2px;color:#3b82f6;margin:14px 0 3px;padding-top:12px;border-top:1px solid var(--line)}.to-top{position:fixed;right:17px;bottom:18px;width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#60a5fa,#2563eb);color:white;font-size:17px;box-shadow:0 5px 16px rgba(37,99,235,.25);display:none;z-index:20}.to-top.show{display:block}
+body.dark-mode h1{color:var(--text-primary);text-shadow:0 0 8px rgba(96,165,250,.15)}body.dark-mode .hero{background:linear-gradient(135deg,rgba(59,130,246,.2),rgba(30,41,59,.35));border-color:rgba(96,165,250,.22)}body.dark-mode .modus-num{color:#93c5fd}body.dark-mode .case-date,body.dark-mode .case-source,body.dark-mode .report-link em{color:#93c5fd}body.dark-mode .section-icon{background:rgba(59,130,246,.18)}
+@media(max-width:380px){.card{padding:15px;border-radius:23px}.stop-grid{gap:6px}.stop-card{padding:9px;min-height:124px}.stop-card p,.modus-body p,.modus-body li{font-size:11px}.section h2{font-size:17px}h1{font-size:25px}.report-links{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main class="card">
+  <div class="top-controls">
+    <a class="back-link" href="index.html" aria-label="Kembali ke LuckNub">← <span>Kembali</span></a>
+    <button class="theme-btn" id="themeToggle" type="button" title="Mode gelap/terang" aria-label="Ganti tema">🌙</button>
+  </div>
+  <h1>ANTI SCAM GUIDE</h1>
+  <p class="subtitle">Kenali tanda-tandanya, lindungi akun dan uangmu, serta tahu apa yang harus dilakukan sebelum terlambat.</p>
+  <p class="updated">Panduan diperbarui: 9 Desember 2026</p>
+
+  <section class="hero">
+    <div class="hero-top">
+      <div class="hero-icon">🛡️</div>
+      <div><h2>Berhenti sejenak sebelum percaya</h2><p>Penipu sering memanfaatkan rasa takut, panik, rasa kasihan, atau keinginan mendapat keuntungan cepat.</p></div>
+    </div>
+    <div class="hero-note"><strong>Ingat:</strong> nomor yang terlihat dikenal, foto profil yang meyakinkan, bukti transfer, surat berlogo, suara, bahkan video belum tentu asli. Verifikasi melalui saluran resmi yang kamu cari sendiri.</div>
+  </section>
+
+  <section class="section" id="stop">
+    <div class="section-head"><span class="section-icon">🧭</span><h2>Prinsip S.T.O.P. sebelum transaksi</h2></div>
+    <p class="section-intro">Empat kebiasaan sederhana yang dianjurkan Satgas PASTI/OJK untuk mengurangi risiko tertipu.</p>
+    <div class="stop-grid">
+      <article class="stop-card"><div class="stop-letter">S</div><h3>Sadari kejanggalan</h3><p>Curigai keuntungan tinggi, pekerjaan mudah bergaji besar, hadiah mendadak, atau harga yang jauh di bawah pasaran.</p></article>
+      <article class="stop-card"><div class="stop-letter">T</div><h3>Tahan diri sejenak</h3><p>Jangan terburu-buru transfer karena diancam, diburu waktu, diminta merahasiakan transaksi, atau takut akun diblokir.</p></article>
+      <article class="stop-card"><div class="stop-letter">O</div><h3>Observasi dan cek</h3><p>Periksa identitas, izin, rekening, alamat situs, dan detail transaksi lewat kanal resmi yang kamu buka sendiri.</p></article>
+      <article class="stop-card"><div class="stop-letter">P</div><h3>Proteksi data dan dana</h3><p>Rahasiakan OTP, PIN, kata sandi, data kartu, dan jangan pasang aplikasi dari tautan atau file tak jelas.</p></article>
+    </div>
+    <div class="quick-alert"><strong>Aturan paling aman:</strong> pihak resmi tidak membutuhkan OTP, PIN, atau kata sandi untuk “membantu verifikasi”. Jangan berikan kode tersebut kepada siapa pun, termasuk orang yang mengaku petugas bank, polisi, kurir, admin, atau CS.</div>
+  </section>
+
+  <section class="section" id="modus">
+    <div class="section-head"><span class="section-icon">🚩</span><h2>Modus penipuan yang perlu dikenali</h2></div>
+    <p class="section-intro">Tekan tiap topik untuk melihat cara kerja, tanda bahaya, dan langkah pencegahannya. Modus bisa digabungkan dalam satu serangan.</p>
+    <div class="modus-list">
+      <details class="modus" open>
+        <summary><span class="modus-num">01</span> Lowongan kerja, tugas online, dan misi komisi</summary>
+        <div class="modus-body">
+          <p>Pelaku menawarkan pekerjaan paruh waktu seperti memberi rating, menyukai video, mengikuti akun, menonton konten, mengisi pesanan, atau “membantu menaikkan penjualan”. Tawaran sering datang melalui WhatsApp, Telegram, atau media sosial.</p>
+          <span class="label">Pola jebakan</span>
+          <ul><li>Korban diberi tugas ringan dan kadang dibayar kecil agar percaya.</li><li>Berikutnya korban diminta deposit untuk membuka level, menyelesaikan pesanan, atau mencairkan komisi.</li><li>Nominal deposit meningkat; saat ingin menarik uang, muncul alasan harus top up lagi, membayar pajak, atau memperbaiki skor.</li><li>Admin menghilang atau akun korban diblokir setelah dana masuk.</li></ul>
+          <div class="redflag"><strong>Tanda bahaya:</strong> harus menyetor uang agar bisa bekerja, membayar untuk mencairkan gaji, atau keuntungan dijamin hanya dengan klik dan deposit.</div>
+          <div class="safe-tip"><strong>Langkah aman:</strong> jangan membayar untuk memperoleh pekerjaan. Verifikasi perusahaan lewat situs dan kontak resmi; jangan percaya tangkapan layar komisi dari grup.</div>
+        </div>
+      </details>
+      <details class="modus">
+        <summary><span class="modus-num">02</span> Investasi, trading, dan kripto palsu</summary>
+        <div class="modus-body">
+          <p>Pelaku mengiklankan keuntungan besar dan cepat dengan risiko seolah-olah kecil. Korban diarahkan ke grup “sinyal”, mentor, aplikasi, dashboard, atau situs yang menampilkan grafik dan saldo keuntungan palsu.</p>
+          <span class="label">Pola jebakan</span>
+          <ul><li>Awalnya korban diminta menyetor nominal kecil dan ditunjukkan profit di aplikasi.</li><li>Korban diminta menambah modal atau mengajak anggota lain untuk memperoleh bonus.</li><li>Saldo pada dashboard tampak naik, tetapi bukan bukti dana benar-benar tersedia.</li><li>Saat penarikan, pelaku meminta biaya pajak, biaya validasi, deposit tambahan, atau biaya buka blokir.</li></ul>
+          <div class="redflag"><strong>Tanda bahaya:</strong> profit tetap/pasti, “tanpa risiko”, tekanan untuk transfer sekarang, atau diminta mentransfer ke rekening pribadi.</div>
+          <div class="safe-tip"><strong>Langkah aman:</strong> cek izin pelaku dan produk melalui situs resmi OJK. Jangan menggunakan tautan verifikasi dari admin grup; ketik sendiri alamat situs resmi.</div>
+        </div>
+      </details>
+      <details class="modus">
+        <summary><span class="modus-num">03</span> Menyamar sebagai bank, polisi, instansi, CS, atau keluarga</summary>
+        <div class="modus-body">
+          <p>Pelaku memakai nama, logo, seragam, kartu identitas, foto profil, atau nomor yang menyerupai pihak resmi. Mereka bisa mengaku ada transaksi mencurigakan, paket bermasalah, kasus hukum, hadiah, atau keluarga sedang darurat.</p>
+          <span class="label">Pola jebakan</span>
+          <ul><li>Korban dibuat panik lalu diminta mengikuti instruksi tanpa sempat berpikir.</li><li>Pelaku meminta OTP/PIN, data rekening, foto KTP, berbagi layar, atau memasang aplikasi.</li><li>Pelaku memakai nomor baru dan foto profil keluarga/teman untuk meminta transfer.</li><li>Teknik AI dapat dipakai untuk membuat pesan, suara, atau visual lebih meyakinkan.</li></ul>
+          <div class="redflag"><strong>Tanda bahaya:</strong> ancaman penangkapan, akun diblokir, denda mendadak, atau permintaan uang dan kode rahasia melalui chat/telepon.</div>
+          <div class="safe-tip"><strong>Langkah aman:</strong> tutup telepon, cari nomor resmi dari situs/aplikasi asli, lalu hubungi kembali. Untuk keluarga, konfirmasi melalui nomor lama atau orang lain yang dipercaya dan ajukan pertanyaan yang hanya diketahui keluarga.</div>
+        </div>
+      </details>
+      <details class="modus">
+        <summary><span class="modus-num">04</span> Penyalahgunaan paylater dan pinjaman</summary>
+        <div class="modus-body">
+          <p>Pelaku berpura-pura menjadi customer service, kurir, petugas pembiayaan, atau pihak yang menawarkan bantuan limit. Tujuannya mendapatkan akses ke akun, kode verifikasi, atau fasilitas kredit milik korban.</p>
+          <span class="label">Pola jebakan</span>
+          <ul><li>Korban ditawari pencairan limit, pembatalan transaksi, refund, atau penghapusan tagihan.</li><li>Pelaku mengirim tautan “konfirmasi” lalu meminta data login dan OTP.</li><li>Korban diarahkan melakukan paylater/pinjaman atas namanya sendiri dan menyerahkan hasilnya kepada pelaku.</li><li>Barang atau dana tidak diterima, tetapi tagihan tetap menjadi tanggung jawab pemilik akun.</li></ul>
+          <div class="redflag"><strong>Tanda bahaya:</strong> diminta menyebut OTP, mengirim kode verifikasi, mengaktifkan limit, atau melakukan pinjaman untuk orang lain.</div>
+          <div class="safe-tip"><strong>Langkah aman:</strong> jangan berikan akses akun. Hubungi penyedia paylater melalui aplikasi resmi dan periksa riwayat transaksi serta tagihan secara berkala.</div>
+        </div>
+      </details>
+      <details class="modus">
+        <summary><span class="modus-num">05</span> Phishing, tautan palsu, dan file APK</summary>
+        <div class="modus-body">
+          <p>Pesan dibuat seolah-olah berasal dari kurir, undangan pernikahan, tagihan, surat tilang, pajak, bank, lowongan, atau dokumen penting. Tautan dapat membuka situs tiruan; file Android berakhiran .apk dapat memasang aplikasi berbahaya.</p>
+          <span class="label">Pola jebakan</span>
+          <ul><li>Korban diminta membuka tautan dan mengisi username, kata sandi, nomor kartu, atau OTP.</li><li>File APK meminta izin membaca SMS, notifikasi, aksesibilitas, atau izin lain yang tidak relevan.</li><li>Informasi dari SMS/notifikasi dapat disalahgunakan untuk mengambil alih akun dan transaksi.</li></ul>
+          <div class="redflag"><strong>Tanda bahaya:</strong> file .apk dikirim sebagai dokumen/undangan, alamat situs salah eja, atau tautan meminta login dan kode OTP.</div>
+          <div class="safe-tip"><strong>Langkah aman:</strong> jangan instal APK dari pesan. Unduh aplikasi hanya dari toko aplikasi resmi dan periksa nama pengembang. Jangan aktifkan izin aksesibilitas/SMS untuk aplikasi yang tidak jelas.</div>
+        </div>
+      </details>
+      <details class="modus">
+        <summary><span class="modus-num">06</span> Bukti transfer, QRIS, dan invoice palsu</summary>
+        <div class="modus-body">
+          <p>Pelaku menunjukkan tangkapan layar pembayaran yang diedit, bukti transfer palsu, atau bukti transaksi yang dibuat dengan alat pengolah gambar/AI. Ada juga risiko stiker QRIS diganti sehingga pembayaran masuk ke penerima yang berbeda.</p>
+          <span class="label">Pola jebakan</span>
+          <ul><li>Pelaku buru-buru meminta barang diserahkan karena mengaku sudah membayar.</li><li>Pelaku menunjukkan gambar sukses, tetapi transaksi tidak muncul pada aplikasi atau dashboard penerima.</li><li>Nominal, nama merchant, tanggal, atau detail transaksi pada bukti tidak cocok.</li><li>QRIS yang ditempel di tempat umum bisa saja bukan milik merchant sebenarnya.</li></ul>
+          <div class="redflag"><strong>Tanda bahaya:</strong> hanya ada screenshot dari pembeli, notifikasi tidak masuk, atau pembeli mendesak barang diserahkan sebelum saldo/transaksi terverifikasi.</div>
+          <div class="safe-tip"><strong>Langkah aman untuk penjual:</strong> cek transaksi di aplikasi merchant/rekening sendiri, pastikan nama penerima dan jumlahnya cocok, lalu baru serahkan barang. Jangan jadikan screenshot sebagai bukti pembayaran.</div>
+        </div>
+      </details>
+      <details class="modus">
+        <summary><span class="modus-num">07</span> Marketplace, toko media sosial, dan jasa titip</summary>
+        <div class="modus-body">
+          <p>Pelaku membuat toko/akun palsu, memakai foto produk milik orang lain, atau menawarkan harga sangat murah. Setelah korban tertarik, transaksi dipindah ke chat pribadi dan pembayaran diarahkan ke rekening di luar sistem platform.</p>
+          <span class="label">Pola jebakan</span>
+          <ul><li>Harga terlalu murah, stok terbatas, dan harus transfer segera.</li><li>Penjual mengirim tautan pembayaran, resi, atau kurir palsu.</li><li>Pelaku mengaku sebagai admin marketplace dan meminta biaya tambahan untuk pencairan/refund.</li><li>Akun memakai testimoni salinan atau komentar yang tampak dibuat-buat.</li></ul>
+          <div class="redflag"><strong>Tanda bahaya:</strong> diminta keluar dari sistem pembayaran resmi, transfer ke rekening pribadi, atau membayar biaya baru yang tidak tercantum pada aplikasi.</div>
+          <div class="safe-tip"><strong>Langkah aman:</strong> tetap bertransaksi di dalam platform, cek umur akun dan ulasan secara kritis, serta gunakan fitur komplain resmi. Jangan membuka tautan “refund” dari chat.</div>
+        </div>
+      </details>
+      <details class="modus">
+        <summary><span class="modus-num">08</span> Penipuan komunitas game dan barang digital</summary>
+        <div class="modus-body">
+          <p>Di komunitas game, pelaku bisa menyamar sebagai admin, moderator, pembeli, penjual, atau jasa middleman. Modusnya berupa jual beli item/akun, top up murah, hadiah, giveaway, jasa tambah saldo, hingga klaim hadiah palsu.</p>
+          <span class="label">Pola jebakan</span>
+          <ul><li>Pelaku mengirim akun admin palsu melalui DM lalu meminta login, OTP, atau kode pemulihan.</li><li>Pelaku mengaku ada middleman tepercaya tetapi memakai akun tiruan.</li><li>Korban diminta membuka situs eksternal untuk “cek item”, “verifikasi akun”, atau “klaim hadiah”.</li><li>Setelah item/uang dikirim, pihak lain membatalkan transaksi atau memblokir korban.</li></ul>
+          <div class="redflag"><strong>Tanda bahaya:</strong> admin menghubungi lebih dulu dan meminta data login, transaksi harus buru-buru, atau diminta memakai perantara yang tidak bisa diverifikasi.</div>
+          <div class="safe-tip"><strong>Langkah aman:</strong> jangan bagikan akun, password, OTP, atau kode pemulihan. Verifikasi identitas admin lewat kanal komunitas resmi dan gunakan mekanisme transaksi yang disediakan platform/game. Jangan percaya hanya karena seseorang memakai nama atau foto admin.</div>
+        </div>
+      </details>
+      <details class="modus">
+        <summary><span class="modus-num">09</span> Hadiah, undian, donasi, dan biaya pencairan</summary>
+        <div class="modus-body">
+          <p>Korban diberi tahu menang hadiah, memperoleh bantuan, mendapat warisan, atau harus membayar biaya untuk menerima dana. Pelaku bisa meminta biaya pajak, administrasi, materai, ongkos kurir, atau biaya aktivasi di muka.</p>
+          <span class="label">Pola jebakan</span>
+          <ul><li>Hadiah tidak pernah diikuti bukti keikutsertaan yang jelas.</li><li>Korban diminta transfer ke rekening pribadi untuk “membuka” hadiah.</li><li>Setelah satu biaya dibayar, muncul biaya lain yang terus bertambah.</li></ul>
+          <div class="redflag"><strong>Tanda bahaya:</strong> harus mengirim uang terlebih dahulu untuk menerima hadiah atau dana yang katanya sudah menjadi hakmu.</div>
+          <div class="safe-tip"><strong>Langkah aman:</strong> periksa penyelenggara dan syarat resmi melalui situs yang diketik sendiri. Jangan membayar biaya yang hanya disampaikan lewat pesan pribadi.</div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="section" id="kasus">
+    <div class="section-head"><span class="section-icon">📰</span><h2>Contoh kejadian yang diberitakan pada 2026</h2></div>
+    <p class="section-intro">Contoh berikut bersumber dari rilis/berita yang terbit pada 2026. Tanggal publikasi dibedakan dari periode kejadian atau pemantauan.</p>
+    <article class="case-card">
+      <div class="case-date">2 Desember 2026 · Rilis Satgas PASTI/OJK</div>
+      <h3>OJK menyoroti lima tren penipuan keuangan selama Januari–Oktober 2026</h3>
+      <p>Modus yang disebut meliputi lowongan kerja dan tugas daring yang meminta deposit, investasi/trading/kripto dengan janji imbal hasil tinggi, penyamaran sebagai instansi atau petugas, penyalahgunaan limit paylater/pinjaman, serta phishing dan pencurian OTP. Dalam rilis yang sama, Satgas PASTI menyebut 1.512 entitas keuangan ilegal dihentikan selama Januari–31 Oktober 2026. IASC mencatat dana terkait penipuan yang diblokir sebesar Rp970,3 miliar dan pengembalian dana yang difasilitasi sebesar Rp210,75 miliar.</p>
+      <a class="case-source" href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Satgas-PASTI-Perkuat-Pemberantasan-Aktivitas-Keuangan-Ilegal%2C-23-Pergadaian-Ilegal-Dihentikan.aspx" target="_blank" rel="noopener noreferrer">Baca siaran pers OJK ↗</a>
+    </article>
+    <article class="case-card">
+      <div class="case-date">10 November 2026 · Rilis Satgas PASTI/OJK</div>
+      <h3>16 entitas diduga menjalankan aktivitas keuangan ilegal</h3>
+      <p>OJK menyebut dugaan modus berupa deposit dan pengerjaan tugas, perdagangan saham/instrumen keuangan, pencatutan identitas perusahaan berizin, serta penggunaan teknologi AI untuk meyakinkan masyarakat. Ini menunjukkan bahwa tampilan profesional, nama perusahaan, atau materi promosi yang meyakinkan bukan bukti legalitas.</p>
+      <a class="case-source" href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Satgas-PASTI-Hentikan-Kegiatan-16-Entitas-yang-Diduga-Lakukan-Aktivitas-Keuangan-Ilegal.aspx" target="_blank" rel="noopener noreferrer">Baca siaran pers OJK ↗</a>
+    </article>
+    <article class="case-card">
+      <div class="case-date">30 Mei 2026 · Kasus di Surabaya</div>
+      <h3>Bukti pembayaran QRIS palsu hasil edit AI digunakan untuk menipu toko</h3>
+      <p>DetikJatim memberitakan kasus di Bulak Banteng Wetan, Surabaya. Polisi menyebut pelaku menggunakan bukti QRIS yang diedit dengan bantuan AI untuk melakukan transaksi tarik tunai. Kerugian yang diberitakan mencapai Rp3,39 juta. Pelajaran penting bagi penjual: periksa transaksi di aplikasi atau rekening penerima sendiri; jangan menyerahkan uang/barang hanya berdasarkan gambar bukti dari pembeli.</p>
+      <a class="case-source" href="https://www.detik.com/jatim/hukum-dan-kriminal/d-8510532/pria-kaltim-tipu-toko-di-surabaya-pakai-bukti-transaksi-palsu-hasil-ai/amp" target="_blank" rel="noopener noreferrer">Baca laporan detikJatim ↗</a>
+    </article>
+    <article class="case-card">
+      <div class="case-date">2 Juni 2026 · Pengungkapan kasus WO</div>
+      <h3>Promosi wedding organizer di Instagram dilanjutkan lewat WhatsApp</h3>
+      <p>RRI memberitakan pengungkapan kasus WO Marwah. Calon pelanggan mengetahui promosi dari Instagram, kemudian komunikasi dan penawaran paket berlanjut melalui WhatsApp dengan promo menarik. Polisi mengimbau masyarakat mengecek legalitas, rekam jejak, dan kewajaran harga sebelum membayar atau menandatangani kerja sama.</p>
+      <a class="case-source" href="https://rri.co.id/hukum/kriminalitas/2461825/polisi-ungkap-modus-wo-marwah-tipu-calon-pengantin" target="_blank" rel="noopener noreferrer">Baca laporan RRI ↗</a>
+    </article>
+    <p class="case-footnote">Contoh ini bukan daftar lengkap dan tidak berarti semua layanan/akun dengan kategori yang sama adalah penipu. Gunakan fakta kasus sebagai pelajaran untuk memeriksa transaksi, bukan untuk menuduh pihak lain tanpa bukti.</p>
+  </section>
+
+  <section class="section" id="cek">
+    <div class="section-head"><span class="section-icon">✅</span><h2>Checklist sebelum mengirim uang</h2></div>
+    <div class="checklist">
+      <div class="check-row"><span class="check">✓</span><p><strong>Periksa penerima.</strong> Cocokkan nama pemilik rekening/ewallet dengan pihak yang seharusnya menerima uang. Jangan abaikan jika nama berbeda tanpa alasan yang dapat diverifikasi.</p></div>
+      <div class="check-row"><span class="check">✓</span><p><strong>Periksa kanal resmi.</strong> Buka aplikasi atau situs resmi secara mandiri, bukan dari tautan yang dikirim orang asing.</p></div>
+      <div class="check-row"><span class="check">✓</span><p><strong>Periksa bukti transaksi.</strong> Lihat status transaksi di rekening atau aplikasi penerima. Screenshot, video, dan notifikasi yang ditunjukkan orang lain bukan bukti dana masuk.</p></div>
+      <div class="check-row"><span class="check">✓</span><p><strong>Jangan berbagi layar.</strong> Jangan berikan OTP, PIN, kata sandi, kode pemulihan, atau akses remote/aksesibilitas kepada orang yang menghubungi secara tiba-tiba.</p></div>
+      <div class="check-row"><span class="check">✓</span><p><strong>Jangan keluar dari platform.</strong> Untuk marketplace, gunakan sistem pembayaran dan komplain resmi. Tolak permintaan transaksi pribadi yang menghilangkan perlindungan platform.</p></div>
+      <div class="check-row"><span class="check">✓</span><p><strong>Simpan bukti.</strong> Simpan chat, profil, nomor, tautan, rekening tujuan, waktu transaksi, bukti pembayaran, dan kronologi. Jangan sebarkan data sensitif milik diri sendiri.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="darurat">
+    <div class="section-head"><span class="section-icon">🚨</span><h2>Jika sudah terlanjur tertipu</h2></div>
+    <div class="emergency">
+      <h3>Jangan menunggu pelaku mengembalikan uang.</h3>
+      <ol>
+        <li><strong>Hentikan komunikasi dan jangan kirim uang lagi.</strong> Pelaku dapat meminta “biaya refund”, “pajak”, atau deposit tambahan.</li>
+        <li><strong>Segera hubungi bank atau penyedia e-wallet</strong> melalui nomor/aplikasi resmi. Minta bantuan mengamankan akun dan melaporkan transaksi. Siapkan waktu, nominal, nomor rekening tujuan, dan bukti transaksi. Pemblokiran atau pengembalian dana tidak dapat dijamin.</li>
+        <li><strong>Laporkan ke IASC secepat mungkin</strong> melalui iasc.ojk.go.id untuk penanganan penipuan transaksi keuangan dan koordinasi upaya pemblokiran rekening terkait.</li>
+        <li><strong>Amankan akun dari perangkat yang bersih.</strong> Ganti kata sandi, keluarkan sesi/perangkat yang tidak dikenal, aktifkan pengamanan tambahan, dan hubungi bank jika sempat memasang APK atau memberikan akses layar.</li>
+        <li><strong>Jika memasang APK mencurigakan,</strong> putuskan koneksi internet perangkat tersebut dan jangan gunakan untuk membuka mobile banking. Hubungi bank dari perangkat lain yang aman; minta bantuan teknis tepercaya untuk memeriksa perangkat.</li>
+        <li><strong>Simpan bukti dan buat laporan kepolisian</strong> melalui kantor polisi/SPKT setempat bila diperlukan. Bawa kronologi, identitas transaksi, chat, tautan, dan bukti lain yang tersedia.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" id="lapor">
+    <div class="section-head"><span class="section-icon">📣</span><h2>Kanal resmi untuk mengecek dan melapor</h2></div>
+    <div class="report-links">
+      <a class="report-link" href="https://iasc.ojk.go.id/" target="_blank" rel="noopener noreferrer"><strong>Indonesia Anti-Scam Centre</strong><span>Pelaporan penipuan transaksi keuangan agar dapat ditindaklanjuti dan dikoordinasikan untuk upaya pemblokiran rekening.</span><em>iasc.ojk.go.id ↗</em></a>
+      <a class="report-link" href="https://sipasti.ojk.go.id/" target="_blank" rel="noopener noreferrer"><strong>Satgas PASTI</strong><span>Laporkan indikasi aktivitas keuangan ilegal, investasi/pinjaman ilegal, atau penyamaran entitas.</span><em>sipasti.ojk.go.id ↗</em></a>
+      <a class="report-link" href="https://www.ojk.go.id/" target="_blank" rel="noopener noreferrer"><strong>Otoritas Jasa Keuangan</strong><span>Periksa informasi dan kanal resmi pengaduan/layanan konsumen.</span><em>ojk.go.id ↗</em></a>
+      <a class="report-link" href="https://www.bi.go.id/" target="_blank" rel="noopener noreferrer"><strong>Bank Indonesia</strong><span>Informasi resmi tentang sistem pembayaran dan QRIS.</span><em>bi.go.id ↗</em></a>
+    </div>
+    <div class="quick-alert"><strong>Penting:</strong> jangan membayar orang yang mengaku bisa mengurus pengembalian dana, membekukan rekening pelaku, atau menghapus laporan. Gunakan kanal resmi di atas dan hubungi bank melalui nomor yang tercantum pada aplikasi/kartu/situs resmi.</div>
+  </section>
+
+  <section class="section" id="sumber">
+    <div class="section-head"><span class="section-icon">🔎</span><h2>Sumber berita dan rujukan</h2></div>
+    <div class="source-list">
+      <a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Satgas-PASTI-Perkuat-Pemberantasan-Aktivitas-Keuangan-Ilegal%2C-23-Pergadaian-Ilegal-Dihentikan.aspx" target="_blank" rel="noopener noreferrer"><strong>OJK/Satgas PASTI · 2 Desember 2026.</strong> Tren penipuan Januari–Oktober 2026 dan langkah S.T.O.P.</a>
+      <a href="https://ojk.go.id/id/berita-dan-kegiatan/info-terkini/Pages/Satgas-PASTI-Hentikan-Kegiatan-16-Entitas-yang-Diduga-Lakukan-Aktivitas-Keuangan-Ilegal.aspx" target="_blank" rel="noopener noreferrer"><strong>OJK/Satgas PASTI · 10 November 2026.</strong> Deposit, pengerjaan tugas, pencatutan identitas, dan penggunaan AI.</a>
+      <a href="https://www.detik.com/jatim/hukum-dan-kriminal/d-8510532/pria-kaltim-tipu-toko-di-surabaya-pakai-bukti-transaksi-palsu-hasil-ai/amp" target="_blank" rel="noopener noreferrer"><strong>detikJatim · 30 Mei 2026.</strong> Kasus bukti QRIS palsu hasil edit AI di Surabaya.</a>
+      <a href="https://rri.co.id/hukum/kriminalitas/2461825/polisi-ungkap-modus-wo-marwah-tipu-calon-pengantin" target="_blank" rel="noopener noreferrer"><strong>RRI · 2 Juni 2026.</strong> Pengungkapan kasus penipuan berkedok wedding organizer.</a>
+      <a href="https://csirt.kemendag.go.id/portal/berita/imbauan-keamanan-modus-penipuan-menggunakan-undangan-pernikahan-elektronik-apk-38" target="_blank" rel="noopener noreferrer"><strong>CSIRT Kementerian Perdagangan · 20 Agustus 2023.</strong> Imbauan keamanan terkait APK undangan elektronik dan penyalahgunaan izin SMS.</a>
+    </div>
+  </section>
+
+  <p class="disclaimer">Panduan ini merupakan edukasi umum, bukan pengganti nasihat hukum atau konfirmasi resmi dari bank/OJK/Polri. Modus terus berubah. Tidak semua nomor, akun, grup, toko, atau tautan yang belum tercantum di database berarti aman; sebaliknya, jangan menuduh seseorang hanya berdasarkan kemiripan nama atau informasi yang belum terverifikasi. Periksa bukti dan gunakan jalur pelaporan resmi.</p>
+  <div class="footer">LUCKNUB · STAY ALERT</div>
+</main>
+<button class="to-top" id="toTop" type="button" title="Kembali ke atas">↑</button>
+<script>
+(function(){
+  const DB_NAME='ToramOnlineToolsDB', DB_VERSION=1, STORE='kv';
+  const icon=document.getElementById('themeToggle');
+  function setTheme(enabled, persist){
+    document.body.classList.toggle('dark-mode',!!enabled);
+    icon.textContent=enabled?'☀️':'🌙';
+    if(persist) saveTheme(enabled?'enabled':'disabled');
+  }
+  function openThemeDb(){
+    return new Promise((resolve,reject)=>{
+      if(!('indexedDB' in window)){reject(new Error('IndexedDB tidak tersedia'));return;}
+      const req=indexedDB.open(DB_NAME,DB_VERSION);
+      req.onupgradeneeded=e=>{const db=e.target.result;if(!db.objectStoreNames.contains(STORE))db.createObjectStore(STORE,{keyPath:'key'});};
+      req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error||new Error('Gagal membuka database tema'));
+    });
+  }
+  async function readTheme(){
+    try{const db=await openThemeDb();const val=await new Promise((resolve,reject)=>{const tx=db.transaction(STORE,'readonly');const req=tx.objectStore(STORE).get('darkMode');req.onsuccess=()=>resolve(req.result?req.result.value:null);req.onerror=()=>reject(req.error);});db.close();return val;}
+    catch(_){try{return localStorage.getItem('darkMode');}catch(__){return null;}}
+  }
+  async function saveTheme(value){
+    try{const db=await openThemeDb();await new Promise((resolve,reject)=>{const tx=db.transaction(STORE,'readwrite');tx.objectStore(STORE).put({key:'darkMode',value});tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);});db.close();}
+    catch(_){try{localStorage.setItem('darkMode',value);}catch(__){}}
+  }
+  readTheme().then(value=>setTheme(value==='enabled',false));
+  icon.addEventListener('click',()=>setTheme(!document.body.classList.contains('dark-mode'),true));
+  const topBtn=document.getElementById('toTop');
+  window.addEventListener('scroll',()=>topBtn.classList.toggle('show',window.scrollY>350),{passive:true});
+  topBtn.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+})();
+</script>
+</body>
+</html>
